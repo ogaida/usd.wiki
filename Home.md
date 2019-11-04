@@ -1,3 +1,3 @@
 # Content
 
-- [import from csv](as)
+- [import from csv](import-scripts)
