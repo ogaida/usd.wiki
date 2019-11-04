@@ -9,7 +9,7 @@ mlr --icsv --ifs ';' --ojson cat import.csv | jq -s '[.[0]]'
 then you may transform the json with jq:
 
 ```
-mlr --icsv --ifs ';' --ojson cat M640.csv | jq -s '[.[]|{name: .Hostname,class: {"@id": "400042"},z_variante: {"@COMMON_NAME": "5 - Full managed"},description: .Description}]' > create.json
+mlr --icsv --ifs ';' --ojson cat import.csv | jq -s '[.[]|{name: .Hostname,class: {"@id": "400042"},z_variante: {"@COMMON_NAME": "5 - Full managed"},description: .Description}]' > create.json
 ```
 
 Now you import the records with a ruby script:
