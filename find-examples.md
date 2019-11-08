@@ -1,0 +1,6 @@
+- #### find incidents of a contact by email_address
+
+```bash
+rusdc find --format mlr in "assignee.email_address = 'Oliver.Gaida@sycor.de' and status.sym in ('Service pending','Work in progress.','Customer Pending','Open','Hold','Resolved')" ref_num,z_proj
+ect,summary,status,call_back_date,affected_resource,orig_user_organization
+```
