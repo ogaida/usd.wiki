@@ -4,6 +4,12 @@
 rusdc update_attr in I00001 z_cst_mail_flag 0
 ```
 
+- #### change the call_back_date of ticket
+
+```bash
+rusdc update_attr in I210465 call_back_date "2019-11-12 00:00:12 +0100"
+```
+
 - #### bash-function for closing a ticket
 
 ```bash
