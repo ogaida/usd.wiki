@@ -17,5 +17,6 @@ function close_ticket(){
   fi
 }
 # call with:
-close_change_order C000001
+close_ticket C000001
+close_ticket I00001
 ```
