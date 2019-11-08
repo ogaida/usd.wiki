@@ -1,3 +1,29 @@
+- #### bash-function for finding a CI by a part of its name
+
+be aware of perls lowercase for a better look
+
+```bash
+function find_ci(){
+  rusdc find nr "name like '%"$1"%'" name,description \
+  --format mlr --mlr_format json | perl -ne 'print(lc($_))' |sort
+}
+```
+
+- #### bash-function for finding a contact by a given part of its name and optional a part of its email address
+
+```bash
+function find_cnt(){
+  name=$1
+  dom=$2
+  rusdc find cnt "last_name like '%${name}%' and email_address like '%${dom}%'" \
+  last_name,first_name,email_address,phone_number,mobile_phone --format mlr
+}
+## in action:
+find_cnt aid sycor
+last_name first_name email_address         phone_number  mobile_phone
+Gaida     Oliver     Oliver.Gaida@sycor.de +49....       +49....
+```
+
 - #### find incidents of a contact by email_address
 
 ```bash
