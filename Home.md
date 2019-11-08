@@ -1,3 +1,3 @@
-# Content
+# Welcome
 
-- [import from csv](import-scripts)
+please feel free to support this wiki!
