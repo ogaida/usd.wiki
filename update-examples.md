@@ -12,6 +12,8 @@ rusdc update_attr in I00001 call_back_date "2019-11-12 00:00:12 +0100"
 
 - #### bash-function for closing a ticket
 
+If the ticket can not be closed, check the requirements for closing like workflows and required fields.
+
 ```bash
 function close_ticket(){
   ticket=$1
