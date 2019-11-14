@@ -17,7 +17,7 @@ Now you import the records with a ruby script:
 ```ruby
 #!/usr/bin/env ruby
 require "usd"
-usdp = Usd.new("username","password")
+usdp = Usd.new("username","password","http://sdmserver:8050")
 
 data={}
 arr = JSON.parse(File.open("create.json").read)
