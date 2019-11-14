@@ -44,9 +44,9 @@ function show_changeorder_activities(){
 }
 ```
 
-- #### whereclause sql-like, you can use `is null` for undefined and `not like` for negation:
+- #### whereclause sql-like - you can use `is null` for undefined attributes and `not like` for negation:
 
 ```
-rusdc find nr "class.type = 'server' and z_chg_mgr_1 is null\
- and name not like 'xy%'" name,z_chg_mgr_1 --format mlr 
+rusdc find nr "class.type = 'server' and z_chg_mgr_1 is null"\
+" and name not like 'xy%'" name,z_chg_mgr_1 --format mlr 
 ```
