@@ -1,3 +1,14 @@
+- #### find CIs with specific Childs
+
+finds all Server with z_project.name starting with `123456`, second search all childs with a name starting with `Linux` 
+
+```bash
+rusdc find nr "z_project.name like '123456%' and class.type in ('Server', 'Virtueller Server')"\
+" and delete_flag.sym = 'active'" name --format mlr | tee 123456_server
+for ci in $(cat 123456_server | sed '1 d'); do rusdc find hier "parent.name = '$ci' and"\
+" child.name like 'Linux%'" parent --format mlr | sed '1 d' | head -1 ; done | tee 123456_server_Linux
+```
+
 - #### bash-function for finding a CI by a part of its name
 
 be aware of perls lowercase for a better look
