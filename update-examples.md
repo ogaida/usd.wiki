@@ -1,3 +1,22 @@
+- #### add a log-comment to an incident:
+
+```bash
+echo '{
+  "alg": {
+    "type": {
+      "@COMMON_NAME": "Log Comment"
+    },
+    "analyst": {
+      "@COMMON_NAME": "Gaida, Oliver "
+    },
+    "call_req_id": {
+      "@COMMON_NAME": "I00001"
+    },
+    "description": "my description ..."
+  }
+}' | rusdc create
+```
+
 - #### update field `customer info` set to false:
 
 ```bash
