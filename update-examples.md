@@ -11,7 +11,8 @@ rusdc find nr "name like '$host'" z_backup --format mlr
 z_backup
 first row
 second row
-# now update the field and append new lines at the end of the existing text (we use `jq` for some json specials):
+# now update the field and append new lines at the end of the
+#   existing text (we use `jq` for some json specials):
 rusdc find nr "name like '$host'" "@COMMON_NAME,z_backup" | jq \ 
 '(.[0]|.+{z_backup:(.z_backup+"\nsome new\nlines")})|{nr:.}' \
 | rusdc update
