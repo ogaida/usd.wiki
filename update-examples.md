@@ -1,3 +1,29 @@
+- #### update a text-field
+
+in this example i will update the field `z_backup` of the object `nr` :
+
+```bash
+host=my_server
+# init value and overwrite text if already exist (for newlines use `\n`):
+rusdc update_attr nr $host z_backup "first row\nsecond row"
+# let's look
+rusdc find nr "name like '$host'" z_backup --format mlr
+z_backup
+first row
+second row
+# now update the field and append new lines at the end of the existing text (we use `jq` for some json specials):
+rusdc find nr "name like '$host'" "@COMMON_NAME,z_backup" | jq \ 
+'(.[0]|.+{z_backup:(.z_backup+"\nsome new\nlines")})|{nr:.}' \
+| rusdc update
+# let's look again
+rusdc find nr "name like '$host'" z_backup --format mlr
+z_backup
+first row
+second row
+some new
+lines
+```
+
 - #### add a log-comment to an incident:
 
 ```bash
