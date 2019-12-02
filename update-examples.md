@@ -1,3 +1,51 @@
+- #### update a text-field with plain text
+
+```bash
+WSL-001@~$rusdc find nr "name = 'server1'" z_backup | jq -r '.[0]["z_backup"]'
+this is old
+text over
+three lines.
+```
+
+create a shellscript `update_z_backup.sh` with content:
+
+```bash
+#!/usr/bin/env bash
+
+for hostname in server1
+do
+        echo update $hostname
+        export ciname=$hostname
+        rusdc update_attr --plain-text nr $ciname z_backup "$(cat <(rusdc find nr "name = '$ciname'" z_backup | jq -r '.[0]["z_backup"]') <(echo "
+
+----------------
+this is some
+new text ...
+                                                                                                                                                                                                                                                                       "))"
+done
+```
+
+run it
+
+```
+WSL-001@~$./update_z_backup.sh
+update server1
+```
+
+test the result:
+
+```bash
+WSL-001@~$rusdc find nr "name = 'server1'" z_backup | jq -r '.[0]["z_backup"]'
+this is old
+text over
+three lines.
+
+
+----------------
+this is some
+new text ...
+```
+
 - #### update a text-field
 
 in this example i will update the field `z_backup` of the object `nr` :
