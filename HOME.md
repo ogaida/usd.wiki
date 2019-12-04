@@ -9,4 +9,4 @@ foo1  foo QS
 foo2  foo TEST
 ```
 
-more examples under `find examples`
+more examples under `find examples`-Wikipage
