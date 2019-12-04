@@ -1,4 +1,12 @@
-## Welcome
+## rusdc - a client for commandline usage
 
-plese feel free to support this wiki!
+### find records
 
+```bash
+$ rusdc find nr "name like 'foo%'" name,description --format mlr
+name  description
+foo1  foo QS
+foo2  foo TEST
+```
+
+more examples under `find examples`
