@@ -9,4 +9,4 @@ foo1  foo QS
 foo2  foo TEST
 ```
 
-more examples under `find examples`-Wikipage
+more examples under `find examples`-Wikipage or in the [change_log](https://github.com/ogaida/usd/blob/master/change_log.md)
