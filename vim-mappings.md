@@ -10,4 +10,4 @@ map <F3> "zyiW:exe "r !rusdc find --format mlr in \"ref_num = '".@z."'\" ref_num
 ```
 
 if the cursor is on a ci-name in vim, you can press F2 to load some CI-facts from the SDM.
-if the cursor is on an incident-name in vim, you can press F2 to load some incident-facts from the SDM.
+if the cursor is on an incident-name in vim, you can press F3 to load some incident-facts from the SDM.
