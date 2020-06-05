@@ -1,4 +1,4 @@
-i you want to use rusdc in vim, you may map some function keys to rusdc commands:
+if you want to use rusdc in vim, you may map some function-keys to rusdc commands:
 
 `.vimrc` File:
 
