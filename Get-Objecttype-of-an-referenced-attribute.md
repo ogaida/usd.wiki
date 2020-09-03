@@ -12,7 +12,7 @@ function get_attribute_type(){
 
 ### Example
 
-call the function, sample:
+Here i want to know, what is the objecttype of the referenced object through the nr-attribute `z_cust_org`. So i call the function like this:
 
 ```
 $ get_attribute_type nr z_cust_org
