@@ -10,7 +10,7 @@ function get_attribute_type(){
 }
 ```
 
-### Sample
+### Example
 
 call the function, sample:
 
