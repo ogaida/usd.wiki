@@ -31,7 +31,7 @@ the last parameter `org` is the objecttype of the referenced object of the `nr`-
 
 ### Where i do not need this
 
-I do not need the Objecttype for attributes of type Text/String, Integer an Boolean. For example the `chg`-attribute `description` is a String. So than you update this field with 
+I do not need the Objecttype for attributes of type Text/String, Integer an Boolean. For example the `chg`-attribute `description` is a String. So then you update this field with 
 
 ```
 rusdc update_attr chg MyCI description "my new description"
