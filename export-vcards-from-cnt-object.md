@@ -20,3 +20,5 @@ REV:<%= time %>
 END:VCARD
     EOF
 ```
+
+for details look at the `rusdc` file.
