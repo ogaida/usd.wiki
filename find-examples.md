@@ -1,3 +1,11 @@
+- #### csv output with fieldseperator `;`
+
+```
+rusdc find nr '[456]%sap' name,z_project --format mlr --mlr_format "csv --ofs ';'"
+```
+
+the optional 'mlr_format' will be attached to `--o` at the `mlr`-commandline. So `"csv --ofs ';'"` will end up with miller-command: `mlr --ijson --ocsv --ofs ';'`
+
 - #### find CIs with specific Childs
 
 finds all Server with z_project.name starting with `123456`, second search all childs with a name starting with `Linux` 
