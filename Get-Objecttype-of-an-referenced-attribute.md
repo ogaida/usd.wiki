@@ -21,7 +21,7 @@ org
 
 ### Where do i need this
 
-i you want to update an attribute with a relation to another object like the `z_cust_org` attribute of the `nr` object. To assign the org "My Org" to the CI "MyCI" you can do the following:
+if you want to update an attribute with a relation to another object like the `z_cust_org` attribute of the `nr` object. To assign the org "My Org" to the CI "MyCI" you can do the following:
 
 ```
 rusdc update_ref_attr nr MyCI z_cust_org "My Org" org
