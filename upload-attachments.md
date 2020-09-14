@@ -36,3 +36,8 @@ incidents and problems are using the `cr`-object internaly, so use the `in_add_a
 rusdc in_add_attachment P00001 ~/my_file.txt
 ```
 
+### how to download
+
+see the asciicast on asciinema
+
+[![asciicast](https://asciinema.org/a/PtPWslNCWPIVQEEh7CU0zivBW.svg)](https://asciinema.org/a/PtPWslNCWPIVQEEh7CU0zivBW)
