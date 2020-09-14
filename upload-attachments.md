@@ -1,4 +1,6 @@
-## There are three rusdc functions
+## rusdc functions 
+
+There are three rusdc functions for uploading attachments:
 
 ```
 $ rusdc | grep add_attachment
