@@ -1,16 +1,16 @@
 create some json in a file named `chgalg.json`:
 
 ```json
-{ "chgalg":
-  {
+{ 
+  "chgalg": {
     "description": "i fixed it...",
-    "analyst":{
+    "analyst": {
       "@COMMON_NAME": "Gaida, Oliver "
     },
-    "change_id":{
+    "change_id": {
       "@COMMON_NAME": "CO000001"
     },
-    "type":{
+    "type": {
       "@COMMON_NAME": "Log Comment"
     }
   }
