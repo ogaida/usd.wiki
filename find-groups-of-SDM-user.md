@@ -1,6 +1,6 @@
 ## with ruby
 
-`usd` is the Usd-Instance-Objekt
+`usd` is the Usd-instance-object
 
 ```ruby
     grps = usd.search("grpmem",{"fields" => "group","WC" => "member.email_address like 'my.email@whatever.com'"})
