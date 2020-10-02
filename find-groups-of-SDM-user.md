@@ -16,7 +16,6 @@
 ## with rusdc
 
 ```bash
-rusdc find grpmem "member.email_address  = 'my.email@whatever.com'" group
-# check if active
-rusdc find grp "last_name like 'my_group' and delete_flag.sym = 'Active'"
+grouplist=$(rusdc find grpmem "member.email_address  = 'my.email@whatever.com'" group --format mlr | sed 1d | paste -sd "," - | sed "s/,/','/g")
+rusdc find grp "last_name in ('$grouplist') and delete_flag.sym = 'Active'" last_name --format mlr
 ```
