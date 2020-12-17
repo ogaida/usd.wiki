@@ -20,8 +20,7 @@ do
 
 ----------------
 this is some
-new text ...
-                                                                                                                                                                                                                                                                       "))"
+new text ..."))"
 done
 ```
 
